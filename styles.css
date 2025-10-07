@@ -1,0 +1,56 @@
+:root{
+    --theme: hsl(0, 0%, 0%);
+    --text-color: hsl(0, 0%, 0%);
+    --lightness: hsl(0, 0%, 100%);
+    --percentage: 10%
+}
+
+body{
+    background-color: 
+        color-mix(in hsl, var(--theme), var(--lightness) var(--percentage));
+    color: 
+        color-mix(in hsl, var(--text-color), var(--lightness) 100%);
+    font-family: Arial;
+}
+.upper-menu{
+    background-color: 
+         color-mix(in hsl, var(--theme), var(--lightness) 5%);
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 50px;
+    text-align: center;
+}
+button{
+    margin-top: 7px;
+    border: none;
+    padding: 10px 10px;  
+    border-radius: 10px;
+    font-weight: bolder;
+    background-color:
+         color-mix(in hsl, var(--theme), var(--lightness) 10%);
+    color:  color-mix(in hsl, var(--text-color), var(--lightness) 100%);
+}
+button:hover{
+    opacity: 0.7;
+    cursor: pointer;
+}
+button:active{
+    opacity: 0.4;
+}
+
+.side-menu{
+    background-color:
+         color-mix(in hsl, var(--theme), var(--lightness) 5%);
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 50px;
+    color: rgba(0, 0, 0, 0);
+}
+.text-container{
+    margin-left: 60px;
+    font-size: 25px;
+}
